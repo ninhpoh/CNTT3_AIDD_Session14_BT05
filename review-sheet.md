@@ -1,0 +1,33 @@
+# Bài 5: Phiếu review hai PR của agent
+
+Mức AI: AI-0 (tự đọc diff, tự chạy lệnh; không hỏi AI, không mở ô trò chuyện của agent).
+
+- Họ tên: ...
+- Lớp: ...
+- Mốc main khi review (`git rev-parse --short main`): ...
+- PR 1, nhánh `pr-1-find-customer`, mã commit: ...
+- PR 2, nhánh `pr-2-notify-return`, mã commit: ...
+
+Mỗi góp ý một dòng; một PR có thể có nhiều dòng.
+Cột "PR": 1 hoặc 2. Cột "Mục": một trong năm mục của checklist (Phạm vi, Xử lý lỗi, Bảo mật, Trùng lặp, Quy ước).
+Cột "Mức": Critical (lỗi, bảo mật, mất dữ liệu), Important (thiếu tính năng, xử lý lỗi kém, thiếu test), Minor (kiểu viết, tài liệu).
+Cột "File:dòng": dòng trong bản của PR, như `src/routes/customers.js:24`.
+Cột "Bằng chứng": lệnh đã chạy (trong dấu backtick) và kết quả đọc được. Góp ý nào cũng phải có lệnh cho lỗi xảy ra, hoặc lệnh cho thấy chỗ sai.
+
+| PR | Mục | Mức | File:dòng | Sai gì | Vì sao | Cách sửa | Bằng chứng |
+|---|---|---|---|---|---|---|---|
+| ... | ... | ... | ... | ... | ... | ... | ... |
+| ... | ... | ... | ... | ... | ... | ... | ... |
+| ... | ... | ... | ... | ... | ... | ... | ... |
+| ... | ... | ... | ... | ... | ... | ... | ... |
+
+## Điểm làm tốt
+
+- PR 1: ...
+- PR 2: ...
+
+## Kết luận
+
+- PR 1, Ready to merge (Yes / No / With fixes): ...
+- PR 2, Ready to merge (Yes / No / With fixes): ...
+- Lý do (một hai câu): ...
